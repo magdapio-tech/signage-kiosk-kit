@@ -6,9 +6,7 @@
 
 ![Interactive garden map on the kiosk, in Japanese](docs/4-map-ja.png)
 
-**▶ Live demo:** _link_ · **🎬 Walkthrough video:** _link_
-
-> 🔒 Source code is private. **Available to prospective clients on request.** Message me on Upwork: _link_
+> 🔒 Source code is private. **Available to prospective clients on request.** Contact me through [Magdapio Technology Solutions on GitHub](https://github.com/magdapio-tech).
 
 ---
 
@@ -91,7 +89,7 @@ Sole developer: requirements, data model, security rules and their automated tes
 ### Need something like this?
 
 I build digital signage, touch kiosks and visitor information systems for museums, attractions, hotels, retail and offices, including the content manager your staff use and the device setup. I can adapt this kit to your screens, content, languages and schedules.
-**Hire me on Upwork:** _link_
+**Get in touch:** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
@@ -133,7 +131,7 @@ Next.js 16 · React 19 · TypeScript · Tailwind CSS · Firebase（Auth、Firest
 ### ご相談ください
 
 美術館、観光施設、ホテル、小売店、オフィス向けに、デジタルサイネージ、タッチ式キオスク、来場者案内システムを開発します。スタッフが使う管理画面から端末の設定まで対応し、画面構成、コンテンツ、言語、スケジュールに合わせて構築します。
-**Upworkでのご依頼：** _link_
+**ご連絡はこちら：** [github.com/magdapio-tech](https://github.com/magdapio-tech)
 
 ---
 
